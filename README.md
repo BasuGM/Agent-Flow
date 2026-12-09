@@ -4,6 +4,7 @@
 ![Next.js 16](https://img.shields.io/badge/Next.js-16-111827?logo=nextdotjs&logoColor=white)
 ![React 19](https://img.shields.io/badge/React-19-087EA4?logo=react&logoColor=white)
 ![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-local-000000?logo=ollama&logoColor=white)
 
 **Connect a few nodes. Run them on this computer.** A workflow is a path you can see. Text goes in, a prompt or a model step changes it, and an output shows the result. Demo runs in the browser. Local runs call Ollama on this machine. There is no account.
 
