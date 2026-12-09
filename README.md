@@ -65,7 +65,7 @@ A run is checked before it starts. The mode you picked is the mode that finishes
 flowchart TD
     accTitle: How a workflow run moves
     accDescr: The graph is checked, then the chosen mode is locked. Text moves from the input through a prompt, a model, or a transform. A condition follows one branch and skips the other. The output is saved in this browser.
-    graph["Workflow"] --> check["Preflight check"]
+    workflow["Workflow"] --> check["Preflight check"]
     check --> mode["Demo or Local"]
     mode --> input["Text Input"]
     input --> step["Prompt, model, or transform"]
